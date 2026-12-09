@@ -1,0 +1,12 @@
+D:\jocuri\Proiect rust\target\debug\deps\anstyle-e68a4e1485a3f6d7.d: C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\lib.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\macros.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\color.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\effect.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\reset.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\style.rs
+
+D:\jocuri\Proiect rust\target\debug\deps\libanstyle-e68a4e1485a3f6d7.rlib: C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\lib.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\macros.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\color.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\effect.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\reset.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\style.rs
+
+D:\jocuri\Proiect rust\target\debug\deps\libanstyle-e68a4e1485a3f6d7.rmeta: C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\lib.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\macros.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\color.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\effect.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\reset.rs C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\style.rs
+
+C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\lib.rs:
+C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\macros.rs:
+C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\color.rs:
+C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\effect.rs:
+C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\reset.rs:
+C:\Users\Stefan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-1.0.15\src\style.rs:

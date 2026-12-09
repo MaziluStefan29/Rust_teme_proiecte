@@ -1,0 +1,533 @@
+   0.045176100s  INFO prepare_target{force=false package_id=take_a_break v0.1.0 (D:\jocuri\Proiect rust) target="take_a_break"}: cargo::core::compiler::fingerprint: fingerprint error for take_a_break v0.1.0 (D:\jocuri\Proiect rust)/Check { test: false }/TargetInner { name: "take_a_break", doc: true, ..: with_path("D:\\jocuri\\Proiect rust\\src\\main.rs", Edition2021) }
+   0.045239400s  INFO prepare_target{force=false package_id=take_a_break v0.1.0 (D:\jocuri\Proiect rust) target="take_a_break"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\take_a_break-dd810fcdef83d066\bin-take_a_break`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_libgit2_prerelease
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: git_midx_writer_dump
+  16: git_filter_source_repo
+  17: git_midx_writer_dump
+  18: BaseThreadInitThunk
+  19: RtlUserThreadStart
+   0.061706000s  INFO prepare_target{force=false package_id=clap v4.6.10 target="clap"}: cargo::core::compiler::fingerprint: fingerprint error for clap v4.6.10/Check { test: false }/TargetInner { benched: false, ..: lib_target("clap", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\clap-4.6.10\\src\\lib.rs", Edition2024) }
+   0.061741400s  INFO prepare_target{force=false package_id=clap v4.6.10 target="clap"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\clap-82abcfa76c76a5f6\lib-clap`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.062855400s  INFO prepare_target{force=false package_id=clap_builder v4.6.10 target="clap_builder"}: cargo::core::compiler::fingerprint: fingerprint error for clap_builder v4.6.10/Check { test: false }/TargetInner { benched: false, ..: lib_target("clap_builder", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\clap_builder-4.6.10\\src\\lib.rs", Edition2024) }
+   0.062877400s  INFO prepare_target{force=false package_id=clap_builder v4.6.10 target="clap_builder"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\clap_builder-9c02c37bbdee53e0\lib-clap_builder`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_libgit2_prerelease
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: git_midx_writer_dump
+  18: git_filter_source_repo
+  19: git_midx_writer_dump
+  20: BaseThreadInitThunk
+  21: RtlUserThreadStart
+   0.063430700s  INFO prepare_target{force=false package_id=anstream v1.0.1 target="anstream"}: cargo::core::compiler::fingerprint: fingerprint error for anstream v1.0.1/Check { test: false }/TargetInner { ..: lib_target("anstream", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\anstream-1.0.1\\src\\lib.rs", Edition2021) }
+   0.063449300s  INFO prepare_target{force=false package_id=anstream v1.0.1 target="anstream"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\anstream-3cb6121b729dfdb0\lib-anstream`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.064002800s  INFO prepare_target{force=false package_id=anstyle v1.0.15 target="anstyle"}: cargo::core::compiler::fingerprint: fingerprint error for anstyle v1.0.15/Check { test: false }/TargetInner { ..: lib_target("anstyle", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\anstyle-1.0.15\\src\\lib.rs", Edition2021) }
+   0.064021900s  INFO prepare_target{force=false package_id=anstyle v1.0.15 target="anstyle"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\anstyle-e8227bedcbc43de1\lib-anstyle`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.064500800s  INFO prepare_target{force=false package_id=anstyle-parse v1.0.1 target="anstyle_parse"}: cargo::core::compiler::fingerprint: fingerprint error for anstyle-parse v1.0.1/Check { test: false }/TargetInner { ..: lib_target("anstyle_parse", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\anstyle-parse-1.0.1\\src\\lib.rs", Edition2021) }
+   0.064518400s  INFO prepare_target{force=false package_id=anstyle-parse v1.0.1 target="anstyle_parse"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\anstyle-parse-6a881c2cbb8c26f0\lib-anstyle_parse`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.065107600s  INFO prepare_target{force=false package_id=utf8parse v0.2.2 target="utf8parse"}: cargo::core::compiler::fingerprint: fingerprint error for utf8parse v0.2.2/Check { test: false }/TargetInner { ..: lib_target("utf8parse", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\utf8parse-0.2.2\\src\\lib.rs", Edition2018) }
+   0.065127200s  INFO prepare_target{force=false package_id=utf8parse v0.2.2 target="utf8parse"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\utf8parse-607e1889bd84bab2\lib-utf8parse`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.066140000s  INFO prepare_target{force=false package_id=anstyle-query v1.1.6 target="anstyle_query"}: cargo::core::compiler::fingerprint: fingerprint error for anstyle-query v1.1.6/Check { test: false }/TargetInner { ..: lib_target("anstyle_query", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\anstyle-query-1.1.6\\src\\lib.rs", Edition2021) }
+   0.066163800s  INFO prepare_target{force=false package_id=anstyle-query v1.1.6 target="anstyle_query"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\anstyle-query-824fd409c49b7429\lib-anstyle_query`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.066907600s  INFO prepare_target{force=false package_id=windows-sys v0.101.0 target="windows_sys"}: cargo::core::compiler::fingerprint: fingerprint error for windows-sys v0.101.0/Check { test: false }/TargetInner { tested: false, doctest: false, ..: lib_target("windows_sys", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-sys-0.101.0\\src\\lib.rs", Edition2024) }
+   0.066935000s  INFO prepare_target{force=false package_id=windows-sys v0.101.0 target="windows_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\windows-sys-ec3bdaa27886d832\lib-windows_sys`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.067623600s  INFO prepare_target{force=false package_id=windows-link v0.101.0 target="windows_link"}: cargo::core::compiler::fingerprint: fingerprint error for windows-link v0.101.0/Check { test: false }/TargetInner { ..: lib_target("windows_link", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\windows-link-0.101.0\\src\\lib.rs", Edition2024) }
+   0.067642400s  INFO prepare_target{force=false package_id=windows-link v0.101.0 target="windows_link"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\windows-link-f2e3b3103270db0e\lib-windows_link`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_filter_source_repo
+  16: git_libgit2_prerelease
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: <unknown>
+  21: git_midx_writer_dump
+  22: git_filter_source_repo
+  23: git_midx_writer_dump
+  24: BaseThreadInitThunk
+  25: RtlUserThreadStart
+   0.068117900s  INFO prepare_target{force=false package_id=anstyle-wincon v3.0.12 target="anstyle_wincon"}: cargo::core::compiler::fingerprint: fingerprint error for anstyle-wincon v3.0.12/Check { test: false }/TargetInner { ..: lib_target("anstyle_wincon", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\anstyle-wincon-3.0.12\\src\\lib.rs", Edition2021) }
+   0.068134300s  INFO prepare_target{force=false package_id=anstyle-wincon v3.0.12 target="anstyle_wincon"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\anstyle-wincon-2bcf13826e47e584\lib-anstyle_wincon`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.068696800s  INFO prepare_target{force=false package_id=once_cell_polyfill v1.70.2 target="once_cell_polyfill"}: cargo::core::compiler::fingerprint: fingerprint error for once_cell_polyfill v1.70.2/Check { test: false }/TargetInner { ..: lib_target("once_cell_polyfill", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\once_cell_polyfill-1.70.2\\src\\lib.rs", Edition2021) }
+   0.068715500s  INFO prepare_target{force=false package_id=once_cell_polyfill v1.70.2 target="once_cell_polyfill"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\once_cell_polyfill-6100b0dbdbac72cc\lib-once_cell_polyfill`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_filter_source_repo
+  15: git_libgit2_prerelease
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: <unknown>
+  20: git_midx_writer_dump
+  21: git_filter_source_repo
+  22: git_midx_writer_dump
+  23: BaseThreadInitThunk
+  24: RtlUserThreadStart
+   0.069186300s  INFO prepare_target{force=false package_id=colorchoice v1.0.6 target="colorchoice"}: cargo::core::compiler::fingerprint: fingerprint error for colorchoice v1.0.6/Check { test: false }/TargetInner { ..: lib_target("colorchoice", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\colorchoice-1.0.6\\src\\lib.rs", Edition2021) }
+   0.069202900s  INFO prepare_target{force=false package_id=colorchoice v1.0.6 target="colorchoice"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\colorchoice-ebbb46757344147f\lib-colorchoice`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.069649700s  INFO prepare_target{force=false package_id=is_terminal_polyfill v1.70.2 target="is_terminal_polyfill"}: cargo::core::compiler::fingerprint: fingerprint error for is_terminal_polyfill v1.70.2/Check { test: false }/TargetInner { ..: lib_target("is_terminal_polyfill", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\is_terminal_polyfill-1.70.2\\src\\lib.rs", Edition2021) }
+   0.069676800s  INFO prepare_target{force=false package_id=is_terminal_polyfill v1.70.2 target="is_terminal_polyfill"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\is_terminal_polyfill-b48d7af580cbca6a\lib-is_terminal_polyfill`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_filter_source_repo
+  14: git_libgit2_prerelease
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: <unknown>
+  19: git_midx_writer_dump
+  20: git_filter_source_repo
+  21: git_midx_writer_dump
+  22: BaseThreadInitThunk
+  23: RtlUserThreadStart
+   0.070650800s  INFO prepare_target{force=false package_id=clap_lex v1.1.2 target="clap_lex"}: cargo::core::compiler::fingerprint: fingerprint error for clap_lex v1.1.2/Check { test: false }/TargetInner { benched: false, ..: lib_target("clap_lex", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\clap_lex-1.1.2\\src\\lib.rs", Edition2024) }
+   0.070673100s  INFO prepare_target{force=false package_id=clap_lex v1.1.2 target="clap_lex"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\clap_lex-5250a036b2944c67\lib-clap_lex`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.071395400s  INFO prepare_target{force=false package_id=strsim v0.11.1 target="strsim"}: cargo::core::compiler::fingerprint: fingerprint error for strsim v0.11.1/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("strsim", ["lib"], "C:\\Users\\Stefan\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\strsim-0.11.1\\src\\lib.rs", Edition2015) }
+   0.071415400s  INFO prepare_target{force=false package_id=strsim v0.11.1 target="strsim"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\strsim-c25beb9056f7ac0b\lib-strsim`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.075950200s  INFO prepare_target{force=false package_id=take_a_break v0.1.0 (D:\jocuri\Proiect rust) target="take_a_break"}: cargo::core::compiler::fingerprint: fingerprint error for take_a_break v0.1.0 (D:\jocuri\Proiect rust)/Check { test: true }/TargetInner { name: "take_a_break", doc: true, ..: with_path("D:\\jocuri\\Proiect rust\\src\\main.rs", Edition2021) }
+   0.075981100s  INFO prepare_target{force=false package_id=take_a_break v0.1.0 (D:\jocuri\Proiect rust) target="take_a_break"}: cargo::core::compiler::fingerprint:     err: failed to read `D:\jocuri\Proiect rust\target\debug\.fingerprint\take_a_break-38178722576d9390\test-bin-take_a_break`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_libgit2_prerelease
+  11: <unknown>
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: git_midx_writer_dump
+  16: git_filter_source_repo
+  17: git_midx_writer_dump
+  18: BaseThreadInitThunk
+  19: RtlUserThreadStart
+    Checking windows-link v0.101.0
+    Checking utf8parse v0.2.2
+    Checking once_cell_polyfill v1.70.2
+    Checking anstyle v1.0.15
+    Checking colorchoice v1.0.6
+    Checking is_terminal_polyfill v1.70.2
+    Checking clap_lex v1.1.2
+    Checking strsim v0.11.1
+    Checking windows-sys v0.101.0
+    Checking anstyle-parse v1.0.1
+    Checking anstyle-query v1.1.6
+    Checking anstyle-wincon v3.0.12
+    Checking anstream v1.0.1
+    Checking clap_builder v4.6.10
+    Checking clap v4.6.10
+    Checking take_a_break v0.1.0 (D:\jocuri\Proiect rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.40s

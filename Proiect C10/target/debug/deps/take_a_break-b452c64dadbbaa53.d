@@ -1,0 +1,9 @@
+D:\jocuri\Proiect rust\target\debug\deps\take_a_break-b452c64dadbbaa53.d: src\main.rs src\duration.rs src\power.rs
+
+D:\jocuri\Proiect rust\target\debug\deps\take_a_break-b452c64dadbbaa53.exe: src\main.rs src\duration.rs src\power.rs
+
+src\main.rs:
+src\duration.rs:
+src\power.rs:
+
+# env-dep:CARGO_PKG_VERSION=0.1.0
