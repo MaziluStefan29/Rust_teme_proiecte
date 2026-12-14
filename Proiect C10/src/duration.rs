@@ -1,6 +1,6 @@
 use std::time::Duration;
 
-/// Parsează o durată în format uman (ex: "30s", "1m", "1h", "1h30m", "500ms").
+
 pub fn parse_duration(input: &str) -> Result<Duration, String> {
     let trimmed = input.trim();
     if trimmed.is_empty() {
@@ -19,7 +19,6 @@ pub fn parse_duration(input: &str) -> Result<Duration, String> {
             break;
         }
 
-        // Citim valoarea numerică
         let mut num_str = String::new();
         while let Some(&c) = chars.peek() {
             if c.is_ascii_digit() {
@@ -40,7 +39,6 @@ pub fn parse_duration(input: &str) -> Result<Duration, String> {
             .parse()
             .map_err(|_| format!("Valoare numerică prea mare: '{num_str}'."))?;
 
-        // Citim unitatea de timp
         let mut unit = String::new();
         while let Some(&c) = chars.peek() {
             if c.is_ascii_alphabetic() {
@@ -93,7 +91,6 @@ pub fn parse_duration(input: &str) -> Result<Duration, String> {
     Ok(total)
 }
 
-/// Formatează o durată ca HH:MM:SS pentru afișare în terminal.
 pub fn format_duration(duration: Duration) -> String {
     let total_secs = duration.as_secs() + u64::from(duration.subsec_nanos() > 0);
     let hours = total_secs / 3600;
