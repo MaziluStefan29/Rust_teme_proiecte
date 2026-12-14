@@ -22,7 +22,9 @@ impl fmt::Display for Operation {
     }
 }
 
-pub fn build_command(operation: Operation) -> Result<(&'static str, &'static [&'static str]), String> {
+pub fn build_command(
+    operation: Operation,
+) -> Result<(&'static str, &'static [&'static str]), String> {
     #[cfg(target_os = "windows")]
     {
         match operation {
@@ -62,10 +64,9 @@ pub fn build_command(operation: Operation) -> Result<(&'static str, &'static [&'
                 &["-e", "tell app \"System Events\" to restart"],
             )),
             Operation::Sleep => Ok(("pmset", &["sleepnow"])),
-            Operation::Hibernate => Ok((
-                "sh",
-                &["-c", "pmset -a hibernatemode 25 && pmset sleepnow"],
-            )),
+            Operation::Hibernate => {
+                Ok(("sh", &["-c", "pmset -a hibernatemode 25 && pmset sleepnow"]))
+            }
         }
     }
 
@@ -80,7 +81,11 @@ pub fn execute_operation(operation: Operation, dry_run: bool) -> Result<(), Stri
     let (program, args) = build_command(operation)?;
 
     if dry_run {
-        println!("[DRY RUN] S-ar executa comanda: {} {}", program, args.join(" "));
+        println!(
+            "[DRY RUN] S-ar executa comanda: {} {}",
+            program,
+            args.join(" ")
+        );
         return Ok(());
     }
 
@@ -94,7 +99,8 @@ pub fn execute_operation(operation: Operation, dry_run: bool) -> Result<(), Stri
     } else {
         let stderr = String::from_utf8_lossy(&output.stderr).trim().to_string();
         let details = if stderr.is_empty() {
-            "fără detalii (verifică permisiunile de administrator/sudo sau suportul de hibernare)".to_string()
+            "fără detalii (verifică permisiunile de administrator/sudo sau suportul de hibernare)"
+                .to_string()
         } else {
             stderr
         };
